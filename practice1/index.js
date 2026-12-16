@@ -36,19 +36,3 @@ async function getUser() {
 getUser();
 console.log("3. User can still click buttons while data loads!");
 
-console.log("====================================");
-const result1 = "faizan";
-
-switch (result1) {
-  case "faizan":
-    console.log("this is the case 1");
-    break;
-  case "Ali":
-    console.log("this is the case 11");
-    break;
-  default:
-    console.log("this is the default case");
-}
-
-console.log("====================================");
-
